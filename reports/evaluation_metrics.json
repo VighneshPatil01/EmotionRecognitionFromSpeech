@@ -1,0 +1,164 @@
+{
+  "accuracy": 0.3333333333333333,
+  "classification_report": {
+    "angry": {
+      "precision": 0.6296296296296297,
+      "recall": 0.425,
+      "f1-score": 0.5074626865671642,
+      "support": 40.0
+    },
+    "calm": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 40.0
+    },
+    "disgust": {
+      "precision": 0.21333333333333335,
+      "recall": 0.8,
+      "f1-score": 0.3368421052631579,
+      "support": 40.0
+    },
+    "fearful": {
+      "precision": 0.4482758620689655,
+      "recall": 0.325,
+      "f1-score": 0.37681159420289856,
+      "support": 40.0
+    },
+    "happy": {
+      "precision": 0.4074074074074074,
+      "recall": 0.275,
+      "f1-score": 0.3283582089552239,
+      "support": 40.0
+    },
+    "neutral": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 20.0
+    },
+    "sad": {
+      "precision": 0.2857142857142857,
+      "recall": 0.15,
+      "f1-score": 0.19672131147540983,
+      "support": 40.0
+    },
+    "surprised": {
+      "precision": 0.4772727272727273,
+      "recall": 0.525,
+      "f1-score": 0.5,
+      "support": 40.0
+    },
+    "accuracy": 0.3333333333333333,
+    "macro avg": {
+      "precision": 0.30770415567829357,
+      "recall": 0.3125,
+      "f1-score": 0.2807744883079818,
+      "support": 300.0
+    },
+    "weighted avg": {
+      "precision": 0.3282177660568465,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.2994927875285139,
+      "support": 300.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      17,
+      0,
+      14,
+      0,
+      5,
+      0,
+      2,
+      2
+    ],
+    [
+      0,
+      0,
+      36,
+      0,
+      0,
+      0,
+      4,
+      0
+    ],
+    [
+      5,
+      0,
+      32,
+      0,
+      1,
+      0,
+      0,
+      2
+    ],
+    [
+      1,
+      1,
+      9,
+      13,
+      6,
+      0,
+      1,
+      9
+    ],
+    [
+      4,
+      0,
+      11,
+      5,
+      11,
+      0,
+      4,
+      5
+    ],
+    [
+      0,
+      0,
+      14,
+      0,
+      1,
+      0,
+      3,
+      2
+    ],
+    [
+      0,
+      1,
+      20,
+      7,
+      3,
+      0,
+      6,
+      3
+    ],
+    [
+      0,
+      0,
+      14,
+      4,
+      0,
+      0,
+      1,
+      21
+    ]
+  ],
+  "class_names": [
+    "angry",
+    "calm",
+    "disgust",
+    "fearful",
+    "happy",
+    "neutral",
+    "sad",
+    "surprised"
+  ],
+  "split": "GroupShuffleSplit by actor; test and validation speakers held out",
+  "sample_counts": {
+    "train": 900,
+    "validation": 240,
+    "test": 300
+  }
+}
